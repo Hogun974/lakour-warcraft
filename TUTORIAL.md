@@ -27,10 +27,10 @@ downloads included.
 
 | What | Version | Note |
 |---|---|---|
-| **Foundry Virtual Tabletop** | **v14** (tested with 14.370; manifest verified with 14.369) | A Foundry licence is required. The module does not work on v13. |
+| **Foundry Virtual Tabletop** | **v14** (tested with 14.371) | A Foundry licence is required. The module does not work on v13. |
 | **`dnd5e` system** | **6.0.6** recommended | The module accepts 6.0.0 and later; the blank world requires **6.0.6 or later**. Free, installed from Foundry (**Game Systems › Install System**, search for "Dungeons & Dragons Fifth Edition"). |
 | **Module `lakour-warcraft-en`** (English) or `lakour-warcraft` (French) | latest | The content: species, subclasses, items, bestiary, adventures, maps. |
-| **Module `lakour-mj-ia`** (La Kour – MJ IA, the AI GM) | **0.44.1** or later | **Optional** for the module alone, **required** by the blank world (install it first, section 3). Seasonal festivals, reputation clocks, flat or relief visual style, and the AI game master once configured. |
+| **Module `lakour-mj-ia`** (La Kour – MJ IA, the AI GM) | **0.50.0** or later | **Optional** for the module alone, **required** by the blank world (install it first, section 3). Seasonal festivals, reputation clocks, flat or relief visual style, and the AI game master once configured. |
 
 **Optional modules** the blank world enables when present and the AI GM can use: Sequencer and JB2A (animations),
 Automated Animations, FXMaster (weather), Calendaria (date and daily weather), Item Piles (loot, chests, merchants),

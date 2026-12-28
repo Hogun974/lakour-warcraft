@@ -27,10 +27,10 @@ Comptez une demi-heure, téléchargements compris.
 
 | Quoi | Version | Remarque |
 |---|---|---|
-| **Foundry Virtual Tabletop** | **v14** (testé avec la 14.370 ; manifeste vérifié avec la 14.369) | Licence Foundry nécessaire. Le module ne fonctionne pas en v13. |
+| **Foundry Virtual Tabletop** | **v14** (testé avec la 14.371) | Licence Foundry nécessaire. Le module ne fonctionne pas en v13. |
 | **Système `dnd5e`** | **6.0.6** conseillée | Le module accepte la 6.0.0 et plus ; le monde vierge exige **6.0.6 ou plus**. Gratuit, s'installe depuis Foundry (**Systèmes de jeu › Installer un système**, chercher « Dungeons & Dragons Fifth Edition »). |
 | **Module `lakour-warcraft`** | dernière version | Le contenu : peuples, sous-classes, objets, bestiaire, aventures, cartes. |
-| **Module `lakour-mj-ia`** (La Kour – MJ IA) | **0.44.1** ou plus | **Facultatif** pour le module seul, **requis** par le monde vierge (à installer avant lui, section 3). Fêtes de saison, horloges de réputation, style visuel plat ou relief, et le meneur de jeu IA s'il est configuré. |
+| **Module `lakour-mj-ia`** (La Kour – MJ IA) | **0.50.0** ou plus | **Facultatif** pour le module seul, **requis** par le monde vierge (à installer avant lui, section 3). Fêtes de saison, horloges de réputation, style visuel plat ou relief, et le meneur de jeu IA s'il est configuré. |
 
 **Pour jouer en français** (recommandé, rien n'est obligatoire) :
 

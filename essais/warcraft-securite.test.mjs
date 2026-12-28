@@ -142,6 +142,18 @@ test("Fût roulant : une sauvegarde ratée forgée par un autre joueur ne met pe
   assert.deepEqual(supprimes, ["x"], "message du MJ : l'état est ôté");
 });
 
+test("Fût roulant : un effet « à terre » désactivé, resté sur la fiche, est ôté avant d'être reposé (Foundry 14.371 refuse le doublon)", async () => {
+  const ordre = [];
+  const effets = Object.assign([], { get: id => (id === "prone" ? { id, disabled: true, async delete() { ordre.push("ôté"); } } : undefined) });
+  const victime = acteur({ name: "Victime", effects: effets, testUserPermission: possedePar("j1") });
+  const creer = globalThis.ActiveEffect.implementation.create;
+  globalThis.ActiveEffect.implementation.create = async (...a) => { ordre.push("posé"); return creer(...a); };
+  const fut = { flags: { [M]: { aTerre: "echec" } } };
+  await sansAvertir(() => rejouer("createChatMessage", { id: "m1", type: "save", author: mj, rolls: [{ total: 5, options: { target: 15 } }], system: {},
+    getAssociatedActivity: () => ({ item: fut }), getAssociatedActor: () => victime, getAssociatedItem: () => fut }));
+  assert.deepEqual(ordre, ["ôté", "posé"]);
+});
+
 test("Évasion d'agent : un sort forgé au nom d'un autre ne lui ôte pas son évasion ; le sien, oui", async () => {
   const supprimes = [];
   const agent = acteur({ name: "Agent", effects: [{ id: "ev", flags: { [M]: { evasion: true } } }], testUserPermission: possedePar("j1"),

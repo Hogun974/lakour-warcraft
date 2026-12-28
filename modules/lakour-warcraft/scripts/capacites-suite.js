@@ -316,6 +316,8 @@ async function poserATerre(acteur, marque) {
   if (typeof Effet?.fromStatusEffect !== "function") return false;
   const etat = await Effet.fromStatusEffect("prone");
   etat.updateSource({ flags: { [ID]: marque } });
+  // Un effet « à terre » resté sur la fiche mais désactivé porte le même identifiant : depuis la 14.371, Foundry refuse de le recréer.
+  await acteur.effects?.get?.(etat.id)?.delete?.();
   await Effet.create(etat, { parent: acteur, keepId: true });
   return true;
 }

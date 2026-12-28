@@ -533,6 +533,8 @@ sur("createChatMessage", async message => {
   if (typeof Effet?.fromStatusEffect !== "function") return;   // API absente : l'automatisme s'éteint
   const etat = await Effet.fromStatusEffect("prone");
   etat.updateSource({ flags: { [ID]: { futRoulant: message.id } } });
+  // Un effet « à terre » resté sur la fiche mais désactivé porte le même identifiant : depuis la 14.371, Foundry refuse de le recréer.
+  await acteur.effects?.get?.(etat.id)?.delete?.();
   await Effet.create(etat, { parent: acteur, keepId: true });
 });
 // Résistance légendaire dépensée sur ce jet : l'état posé par ce jet est retiré.

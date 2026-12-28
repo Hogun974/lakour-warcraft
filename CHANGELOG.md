@@ -4,10 +4,17 @@ Les versions sont celles du module `lakour-warcraft` (`modules/lakour-warcraft/m
 `lakour-mj-ia` (sous-module) a son propre journal ; la version du moteur embarquée est rappelée quand elle change.
 Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/), dates au format AAAA-MM-JJ.
 
-## Non publié
+## 0.11.4 — 2026-12-28
+
+### Corrigé
+
+- État « à terre » (fût roulant et capacités) : un effet désactivé resté sur la fiche est ôté avant d'être reposé ; Foundry
+  14.371 refuse de créer deux fois le même effet.
 
 ### Modifié
 
+- **Foundry 14.371** : contenu validé avec les schémas de cette version.
+- **Moteur MJ IA 0.50.0** (sous-module `modules/lakour-mj-ia`, minimum du monde vierge).
 - **Moteur MJ IA 0.44.1** (sous-module `modules/lakour-mj-ia`) : réglage « Caméras des joueurs permises » et bloc
   « Caméras des joueurs » de la console (couper ou permettre, ajouter la vidéo au monde, donner la caméra aux joueurs ;
   le micro n'est jamais touché), modèle des compagnons IA choisi dans une liste (vide : un modèle économique du

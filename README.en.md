@@ -64,9 +64,9 @@ programmatically**: no image in the repository is AI-generated, and no Blizzard 
 
 | Component | Version | Note |
 |---|---|---|
-| Foundry Virtual Tabletop | **v14** (verified with 14.369) | A Foundry licence is needed, as for any module. Not compatible with v13. |
+| Foundry Virtual Tabletop | **v14** (verified with 14.371) | A Foundry licence is needed, as for any module. Not compatible with v13. |
 | `dnd5e` system | **6.0.0 or later** (built and tested with 6.0.6) | Free; provides the 2024 rules and the SRD 5.2.1 (classes, spells, feats, equipment). The module references them and copies nothing. |
-| `lakour-mj-ia` module (AI GM) | **0.44.1** or later, optional | Seasonal festivals, reputation clocks, flat or relief visual style, AI game master. Everything else works without it. The blank world requires it; this repository embeds 0.44.1 as a submodule. |
+| `lakour-mj-ia` module (AI GM) | **0.50.0** or later, optional | Seasonal festivals, reputation clocks, flat or relief visual style, AI game master. Everything else works without it. The blank world requires it; this repository embeds 0.44.1 as a submodule. |
 
 Optional modules the code can use when active (none is required): **babele** + **dnd5e_fr-FR** (and **fr-core**)
 for the dnd5e SRD in French; **Sequencer** + **JB2A**, **FXMaster**, **Calendaria**, **Item Piles** and **3D Canvas**

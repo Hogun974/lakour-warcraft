@@ -64,9 +64,9 @@ programme** : aucune image du dépôt n'est générée par une IA, et aucun art,
 
 | Composant | Version | Remarque |
 |---|---|---|
-| Foundry Virtual Tabletop | **v14** (vérifié avec la 14.369) | Licence Foundry nécessaire, comme pour tout module. Le module n'est pas compatible v13. |
+| Foundry Virtual Tabletop | **v14** (vérifié avec la 14.371) | Licence Foundry nécessaire, comme pour tout module. Le module n'est pas compatible v13. |
 | Système `dnd5e` | **6.0.0 ou plus** (développé et éprouvé avec la 6.0.6) | Gratuit ; apporte les règles 2024 et le SRD 5.2.1 (classes, sorts, dons, équipement). Le module s'y réfère sans rien recopier. |
-| Module `lakour-mj-ia` (MJ IA) | **0.44.1** ou plus, facultatif | Fêtes de saison, horloges de réputation, style visuel plat ou relief, meneur de jeu IA. Sans lui, le reste du module fonctionne. Le monde vierge l'exige ; ce dépôt embarque la 0.44.1 en sous-module. |
+| Module `lakour-mj-ia` (MJ IA) | **0.50.0** ou plus, facultatif | Fêtes de saison, horloges de réputation, style visuel plat ou relief, meneur de jeu IA. Sans lui, le reste du module fonctionne. Le monde vierge l'exige ; ce dépôt embarque la 0.44.1 en sous-module. |
 
 Modules facultatifs que le code sait exploiter quand ils sont actifs (rien n'est exigé) :
 
